@@ -8,8 +8,7 @@
     "optimize-images": "node scripts/optimize-images.mjs",
     "build": "node scripts/optimize-images.mjs && tinacms build -c \"astro build\"",
     "preview": "astro preview",
-    "astro": "astro",
-    "postinstall": "patch-package"
+    "astro": "astro"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.2",
@@ -24,7 +23,6 @@
     "@fontsource/inter": "^5.2.8",
     "@resvg/resvg-js": "^2.6.2",
     "@tailwindcss/vite": "^4.2.2",
-    "patch-package": "^8.0.1",
     "satori": "^0.26.0",
     "sharp": "^0.34.5",
     "tailwindcss": "^4.2.2",
